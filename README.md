@@ -6,7 +6,7 @@ Landing page for a modern food delivery service, designed to attract users and p
 
 ## 🔗 Live Demo
 
-👉 [View the live site](https://6861a770e802b8f0967ac14b--stately-peony-ad1d28.netlify.app/)
+👉 [View the live site](https://dohaahmed454.github.io/delivaro-landing-page/Index.html)
 
 ---
 
@@ -29,7 +29,8 @@ Landing page for a modern food delivery service, designed to attract users and p
 - ✅ Fully responsive layout for all devices
 - 🎨 Clean, modern UI/UX
 - 📲 Sections for app download, features, testimonials, and more
-- 🔐 Sign-in / sign-up page (`auth.html`)
+- 🧭 Pages for food categories, restaurants, ratings, order tracking and a user dashboard
+- 🔐 Sign-in and sign-up pages
 
 ---
 
@@ -37,11 +38,16 @@ Landing page for a modern food delivery service, designed to attract users and p
 
 ```
 delivaro-landing-page/
-├── index.html
-├── auth.html
-├── style.css
-├── script.js
-└── screenshot.png
+├── Index.html        # home / landing page
+├── Dashboard.html    # user dashboard
+├── food.html         # food categories
+├── restaurant.html   # restaurants
+├── rating.html       # customer ratings
+├── track.html        # order tracking
+├── contact.html      # contact us
+├── auth.html         # sign in
+├── signup.html       # sign up
+└── README.md
 ```
 
 ---
@@ -53,7 +59,7 @@ git clone https://github.com/Dohaahmed454/delivaro-landing-page.git
 cd delivaro-landing-page
 ```
 
-Then open `index.html` in your browser.
+Then open `Index.html` in your browser.
 
 ---
 
